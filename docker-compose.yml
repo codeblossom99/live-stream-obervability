@@ -1,0 +1,12 @@
+services:
+  stream-observer:
+    image: live-stream-observability/stream-observer:local
+    build:
+      context: .
+    environment:
+      STREAMS_CONFIG: /app/config/streams.yaml
+    volumes:
+      - ./streams.yaml:/app/config/streams.yaml:ro
+    ports:
+      - "9100:9100"
+    restart: unless-stopped
