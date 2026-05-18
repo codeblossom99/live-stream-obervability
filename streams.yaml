@@ -1,0 +1,58 @@
+version: 1
+
+defaults:
+  protocol: flv
+  check_interval: 10s
+  timeout: 5s
+
+streams:
+  - id: speed-roulette-hd
+    name: Speed Roulette
+    quality: HD
+    url: https://livepull-tcsry.iki-utl.cc/live/aro0011hd.flv
+  - id: speed-roulette-hi
+    name: Speed Roulette
+    quality: HI
+    url: https://livepull-tcsry.iki-utl.cc/live/aro0011hi.flv
+  - id: speed-roulette-me
+    name: Speed Roulette
+    quality: ME
+    url: https://livepull-tcsry.iki-utl.cc/live/aro0011me.flv
+  - id: speed-roulette-lo
+    name: Speed Roulette
+    quality: LO
+    url: https://livepull-tcsry.iki-utl.cc/live/aro0011lo.flv
+
+  - id: vip-roulette-hd
+    name: VIP Roulette
+    quality: HD
+    url: https://livepull-cdnw-tcsry.novvy-csl.cc/live/aro0021hd.flv
+  - id: vip-roulette-hi
+    name: VIP Roulette
+    quality: HI
+    url: https://livepull-cdnw-tcsry.novvy-csl.cc/live/aro0021hi.flv
+  - id: vip-roulette-me
+    name: VIP Roulette
+    quality: ME
+    url: https://livepull-cdnw-tcsry.novvy-csl.cc/live/aro0021me.flv
+  - id: vip-roulette-lo
+    name: VIP Roulette
+    quality: LO
+    url: https://livepull-cdnw-tcsry.novvy-csl.cc/live/aro0021lo.flv
+
+  - id: sic-bo-hd
+    name: Sic-Bo
+    quality: HD
+    url: https://livepull-bpsry.iki-utl.cc/live/asb0011hd.flv
+  - id: sic-bo-hi
+    name: Sic-Bo
+    quality: HI
+    url: https://livepull-bpsry.iki-utl.cc/live/asb0011hi.flv
+  - id: sic-bo-me
+    name: Sic-Bo
+    quality: ME
+    url: https://livepull-bpsry.iki-utl.cc/live/asb0011me.flv
+  - id: sic-bo-lo
+    name: Sic-Bo
+    quality: LO
+    url: https://livepull-bpsry.iki-utl.cc/live/asb0011lo.flv
