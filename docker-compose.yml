@@ -2,11 +2,19 @@ services:
   stream-observer:
     image: live-stream-observability/stream-observer:local
     build:
-      context: .
+      context: ./stream-observer
     environment:
       STREAMS_CONFIG: /app/config/streams.yaml
     volumes:
       - ./streams.yaml:/app/config/streams.yaml:ro
     ports:
       - "9100:9100"
+    restart: unless-stopped
+  
+  prometheus:
+    image: prom/prometheus
+    volumes:
+      - ./monitoring/prometheus.yml:/etc/prometheus/prometheus.yml:ro
+    ports:
+      - "9090:9090"
     restart: unless-stopped
