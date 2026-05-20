@@ -1,0 +1,8 @@
+global:
+  scrape_interval: 10s
+
+scrape_configs:
+  - job_name: stream-observer
+    static_configs:
+      - targets:
+          - stream-observer:9100
